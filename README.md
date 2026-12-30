@@ -4,9 +4,11 @@
 
 Software Engineering · Applied AI · Infrastructure · Systems Integration
 
-I design, develop, deploy, and maintain software systems independently, combining application development, artificial intelligence, infrastructure engineering, and business process automation.
+I independently design, build, deploy, and maintain software systems, combining application development, applied AI, infrastructure engineering, and business process automation.
 
-My experience includes over two years of professional engineering work, enterprise software platforms, self-hosted AI infrastructure, distributed networking, native Windows applications, and independent software products.
+I have over two years of professional engineering experience, with end-to-end responsibility for architecture, implementation, integration, deployment, and technical operations.
+
+The case studies below cover commercial systems and independent projects developed without a development team, including AI-assisted engineering.
 
 ## Engineering Profile
 
@@ -14,13 +16,15 @@ My experience includes over two years of professional engineering work, enterpri
 - Independent system design and architectural decision-making.
 - Enterprise application development and business process automation.
 - AI infrastructure, model serving, and retrieval-augmented generation.
+- Data processing, enrichment, and external system integration.
 - Linux and Windows infrastructure engineering.
+- Native desktop and mobile application development.
 - Network engineering, diagnostics, and performance optimization.
 - AI-assisted software engineering with human oversight and technical validation.
 
 ## Contents
 
-- [Commercial Engineering](#commercial-engineering-1)
+- [Commercial Engineering](#commercial-engineering)
   - [Enterprise ERP Platform](#01-enterprise-erp-platform)
   - [Enterprise RAG & AI Platform](#02-enterprise-rag--ai-platform)
   - [Rating & Data Enrichment Platform](#03-rating--data-enrichment-platform)
@@ -28,50 +32,38 @@ My experience includes over two years of professional engineering work, enterpri
   - [High-Availability Infrastructure](#05-high-availability-infrastructure)
   - [Offline-First Android Application](#06-offline-first-android-application)
   - [Enterprise Systems Integration](#07-enterprise-systems-integration)
-- [Independent Engineering](#independent-engineering-1)
+- [Independent Engineering](#independent-engineering)
   - [WindowsThreadOrchestrator](#08-windowsthreadorchestrator)
   - [SXRealms](#09-sxrealms)
   - [VPN Cascade & Network Infrastructure](#10-vpn-cascade--network-infrastructure)
-  - [AI Code — Local AI Engineering Environment](#11-ai-code--local-ai-engineering-environment)
+  - [AI Code](#11-ai-code)
   - [Clippy](#12-clippy)
   - [YTMediaStudio](#13-ytmediastudio)
   - [Local Generative AI Lab](#14-local-generative-ai-lab)
   - [Hardware & Performance Engineering](#15-hardware--performance-engineering)
 - [Technology Overview](#technology-overview)
+- [Engineering Principles](#engineering-principles)
+- [Confidentiality & Source Availability](#confidentiality--source-availability)
 - [Professional Opportunities](#professional-opportunities)
+- [Contact](#contact)
 
-## Project Directory
+## Public Software
 
-### Commercial Engineering
+| Project | Description | Technologies | Availability |
+|---|---|---|---|
+| [Clippy](https://github.com/vvhatvvhat/Clippy) | Native Windows screen region recorder with system audio | Rust, Win32, WASAPI, Media Foundation | [Release](https://github.com/vvhatvvhat/Clippy/releases/latest) |
+| [YTMediaStudio](https://github.com/vvhatvvhat/YTMediaStudio) | Desktop media application with asynchronous process orchestration | C#, .NET, WPF, FFmpeg | [Release](https://github.com/vvhatvvhat/YTMediaStudio/releases/latest) |
+| [TheLastNightmare](https://github.com/vvhatvvhat/TheLastNightmare) | Unreal Engine 5 horror game project | Unreal Engine 5 | Public repository |
 
-| Project | Engineering Domain |
-|---|---|
-| Enterprise ERP Platform | Enterprise Architecture, Full-Stack |
-| Enterprise RAG & AI Platform | Applied AI, LLM Infrastructure |
-| Rating & Data Enrichment Platform | Data Engineering, Systems Integration |
-| Enterprise Learning Platform | Full-Stack, Business Automation |
-| High-Availability Infrastructure | DevOps, IT Operations |
-| Offline-First Android Application | Mobile Engineering |
-| Enterprise Systems Integration | Integration Engineering |
-
-### Independent Engineering
-
-| Project | Engineering Domain |
-|---|---|
-| WindowsThreadOrchestrator | Windows Internals, Rust |
-| SXRealms | Full-Stack, Media Infrastructure |
-| VPN Cascade | Networking, Infrastructure |
-| AI Code | Local AI, Process Orchestration |
-| [Clippy](https://github.com/s777enx/Clippy) | Native Windows Multimedia |
-| [YTMediaStudio](https://github.com/s777enx/YTMediaStudio) | Desktop Software Engineering |
-| Local Generative AI Lab | AI Deployment, Inference |
-| Hardware & Performance Engineering | System Optimization, Diagnostics |
+Clippy and YTMediaStudio include source code, technical documentation, application screenshots, portable Windows x64 releases, and automated GitHub Actions builds.
 
 ---
 
 # Commercial Engineering
 
-The following projects represent professional engineering work performed independently. Commercial source code, customer data, internal documentation, and confidential implementation details are not publicly disclosed.
+The following case studies represent professional engineering work performed independently, with responsibility for architectural decisions, implementation, integration, deployment, and maintenance.
+
+Commercial source code, customer data, internal documentation, and confidential implementation details are not publicly disclosed.
 
 ## 01. Enterprise ERP Platform
 
@@ -83,13 +75,15 @@ Designed and developed a comprehensive enterprise resource planning platform int
 
 - Multi-tenant application architecture.
 - Role-based access control and tenant-level data isolation.
+- Two-factor authentication and administrative security controls.
 - Workforce scheduling, photo-based shift confirmation, and timesheet approval and export.
 - Recruitment and personnel management workflows.
 - CRM, procurement, inventory, and document management.
 - Client-facing portals and reporting systems.
 - Real-time messaging and notifications.
 - Email, telephony, and external service integrations.
-- Audit logging and administrative controls.
+- Audit logging and user activity tracking.
+- Technical incident investigation and third-level support.
 
 ### Technical Highlights
 
@@ -119,6 +113,7 @@ Developed an enterprise AI ecosystem for document processing, knowledge retrieva
 - Streaming language model responses.
 - OpenAI-compatible model gateway.
 - Self-hosted GPU inference infrastructure.
+- Deployment and integration of Qwen and GLM language models.
 - Integration with Nextcloud through a custom application.
 - Document lifecycle management and application-level access controls.
 
@@ -129,8 +124,9 @@ Developed an enterprise AI ecosystem for document processing, knowledge retrieva
 - Separation of retrieval, inference, and application layers.
 - Streaming responses through Server-Sent Events.
 - Containerized model-serving infrastructure.
+- Integration of AI services into existing enterprise workflows.
 
-**Technologies:** Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, LangChain, BM25, vLLM, Docker, PHP, JavaScript, Nextcloud.
+**Technologies:** Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, LangChain, BM25, vLLM, TEI, ONNX, Docker, Kubernetes, PHP, JavaScript, Nextcloud.
 
 ---
 
@@ -147,10 +143,18 @@ Developed a platform for organizational data management, structured evaluation, 
 - Evidence-based scoring and confidence constraints.
 - Organizational and holding-level rating aggregation.
 - Entity deduplication and identifier migration.
-- Data collection, parsing, and normalization.
+- Automated data collection, parsing, and normalization.
 - Batch imports and enrichment workflows.
 - Background task management, monitoring, and cancellation.
 - Integration between data-processing and public-facing applications.
+
+### Technical Highlights
+
+- Structured data validation and normalization.
+- Separation of data-processing and presentation layers.
+- Versioned evaluation models.
+- Asynchronous processing of data enrichment tasks.
+- Integration of external data sources into application workflows.
 
 **Technologies:** TypeScript, React, Next.js, Express, PostgreSQL, Drizzle ORM, Zod, TanStack Query.
 
@@ -184,7 +188,7 @@ Designed and deployed infrastructure supporting enterprise applications, with an
 
 ### Engineering Scope
 
-- Physical server selection and deployment.
+- Physical server selection, procurement, and deployment.
 - Linux server administration and system hardening.
 - Containerized application environments.
 - Kubernetes-based service orchestration.
@@ -194,8 +198,16 @@ Designed and deployed infrastructure supporting enterprise applications, with an
 - S3-compatible object storage replication.
 - Monitoring, automated backups, and recovery procedures.
 - Infrastructure troubleshooting and incident investigation.
+- SSH configuration and access management.
 
-**Technologies:** Linux, Docker, Kubernetes, k3s, Nginx, PostgreSQL, Redis, Bash, SSH, systemd.
+### Engineering Focus
+
+- Reducing single points of failure.
+- Improving operational continuity.
+- Separating application and infrastructure responsibilities.
+- Maintaining recoverable and observable services.
+
+**Technologies:** Linux, Docker, Kubernetes, k3s, Nginx, PostgreSQL, Redis, Bash, SSH, systemd, S3-compatible storage.
 
 ---
 
@@ -215,6 +227,13 @@ Developed a corporate Android application for field operations under intermitten
 - Geolocation-based reporting.
 - Server-side media management, moderation, and audit logging.
 
+### Engineering Focus
+
+- Reliable operation under intermittent network conditions.
+- Local data persistence and synchronization.
+- Integration with enterprise workflows.
+- Consistency between mobile and server-side application state.
+
 ---
 
 ## 07. Enterprise Systems Integration
@@ -229,6 +248,7 @@ Developed and maintained integrations between enterprise applications, external 
 - Industrial equipment and handheld terminal integration.
 - Payment gateway integration.
 - Telephony and communication services.
+- Email and external business service integrations.
 - External API and webhook automation.
 - Nextcloud application development and customization.
 - Raspberry Pi-based remote workstation infrastructure.
@@ -238,13 +258,20 @@ Developed and maintained integrations between enterprise applications, external 
 - Application performance optimization.
 - Network connectivity diagnostics.
 
+### Technical Highlights
+
+- Integration of heterogeneous enterprise systems.
+- Optimization of PHP-FPM, Redis, OPcache, and Nginx configurations.
+- Remote desktop infrastructure using Raspberry Pi and FreeRDP.
+- Automation of external business workflows.
+
 **Technologies:** Python, PHP, JavaScript, REST APIs, Nextcloud, Redis, Nginx, PHP-FPM, OPcache, Docker, Raspberry Pi, FreeRDP, Windows Server, 1C.
 
 ---
 
 # Independent Engineering
 
-Personal software projects and infrastructure experiments developed to solve practical technical problems and explore system-level engineering.
+Personal software projects and infrastructure experiments developed independently to solve practical technical problems and explore system-level engineering.
 
 ## 08. WindowsThreadOrchestrator
 
@@ -275,14 +302,17 @@ An experimental Windows application for observing thread scheduling behavior and
 - Read-back verification of system changes.
 - Conflict-aware restoration of modified thread properties.
 - Recovery mechanisms designed to preserve external changes.
+- User-mode implementation without custom kernel drivers.
 
 **Technologies:** Rust, Win32 API, ETW, Windows CPU Sets, QPC.
 
-**Status:** Experimental implementation with historical synthetic workload and recovery tests. Gaming performance improvements have not been independently validated.
+**Validation:** Synthetic workload and recovery tests have been performed. Gaming performance improvements have not been independently validated.
 
 ---
 
 ## 09. SXRealms
+
+**Status:** Private · Closed source.
 
 **Domain:** Full-Stack Engineering / Media Infrastructure
 
@@ -310,11 +340,11 @@ A privately maintained modular web platform combining user profiles, social func
 
 **Technologies:** Python, Flask, Jinja2, SQLite, FFmpeg, FFprobe, WebSockets, Gunicorn, Nginx, systemd.
 
-**Status:** Private · Closed source.
-
 ---
 
 ## 10. VPN Cascade & Network Infrastructure
+
+**Status:** Private infrastructure.
 
 **Domain:** Network Engineering / DevOps / IT Operations
 
@@ -342,11 +372,13 @@ Designed and maintained a multi-node private networking infrastructure with auto
 
 **Technologies:** Linux, Xray, Nginx, systemd, Python, Bash, TCP/IP, JSON.
 
-**Source Availability:** Private infrastructure. Operational configurations and access details are not disclosed.
+Operational configurations, network addresses, credentials, and access details are not publicly disclosed.
 
 ---
 
-## 11. AI Code — Local AI Engineering Environment
+## 11. AI Code
+
+**Status:** Private.
 
 **Domain:** AI Infrastructure / Developer Productivity / Process Orchestration
 
@@ -378,11 +410,13 @@ Third-party inference engines, models, and AI clients are used as dependencies r
 
 ## 12. Clippy
 
-[Source and releases](https://github.com/s777enx/Clippy)
+**Status:** Public source repository · Published release.
 
 **Domain:** Native Windows Development / Multimedia Engineering
 
-A lightweight Windows utility for recording a selected screen region with system audio.
+[Source code](https://github.com/vvhatvvhat/Clippy) · [Windows x64 releases](https://github.com/vvhatvvhat/Clippy/releases) · [CI builds](https://github.com/vvhatvvhat/Clippy/actions)
+
+A lightweight native Windows utility for recording a selected screen region with system audio.
 
 ### Engineering Scope
 
@@ -404,27 +438,40 @@ A lightweight Windows utility for recording a selected screen region with system
 - Atomic filename reservation.
 - Application-owned file lifecycle management.
 
+### Public Deliverables
+
+- Rust source code.
+- English technical documentation.
+- Application screenshots.
+- Portable Windows x64 release.
+- Automated Windows builds through GitHub Actions.
+
 **Technologies:** Rust, Win32, GDI, WASAPI, Media Foundation, H.264, AAC.
 
 ---
 
 ## 13. YTMediaStudio
 
-[Source and releases](https://github.com/s777enx/YTMediaStudio)
+**Status:** Public source repository · Published release.
 
 **Domain:** Desktop Software Engineering / Multimedia Integration
+
+[Source code](https://github.com/vvhatvvhat/YTMediaStudio) · [Windows x64 releases](https://github.com/vvhatvvhat/YTMediaStudio/releases) · [CI builds](https://github.com/vvhatvvhat/YTMediaStudio/actions)
 
 A Windows desktop application for retrieving media metadata and downloading authorized media in selectable formats and quality levels.
 
 ### Engineering Scope
 
 - Media metadata retrieval.
-- Format and quality selection.
+- Video previews and metadata presentation.
+- MP4 and MP3 format selection.
+- Quality selection.
 - Asynchronous download operations.
 - Progress reporting and application logs.
 - Audio and video processing.
 - Operation cancellation.
 - Child process tree management.
+- Custom WPF desktop interface.
 
 ### Technical Highlights
 
@@ -432,8 +479,19 @@ A Windows desktop application for retrieving media metadata and downloading auth
 - Debounced metadata requests.
 - Responsive desktop UI during background operations.
 - Cancellation of multi-process media workflows.
+- Separation of user interface and external process execution.
+
+### Public Deliverables
+
+- C# and WPF source code.
+- English technical documentation.
+- Application screenshots.
+- Portable Windows x64 release.
+- Automated Windows builds through GitHub Actions.
 
 **Technologies:** C#, .NET, WPF, yt-dlp, FFmpeg.
+
+The portable application requires separately installed yt-dlp and FFmpeg. Setup instructions are provided in the repository.
 
 ---
 
@@ -453,10 +511,22 @@ A personal GPU-based environment for experimenting with locally hosted language 
 - Integration with AI coding assistants and agent frameworks.
 - Local image generation environments.
 - Inference troubleshooting and performance tuning.
+- Evaluation of model and inference engine configurations under hardware constraints.
+
+### Engineering Focus
+
+- Efficient utilization of available GPU and system memory.
+- Practical deployment of local AI services.
+- Integration of inference endpoints with development tools.
+- Balancing model capabilities, resource consumption, and inference performance.
 
 **Technologies:** Qwen, GLM, Basalt, vLLM, OpenCode, Hermes, ComfyUI, SwarmUI, NVIDIA GPU infrastructure.
 
-**Hardware Environment:** NVIDIA RTX 4080 16 GB, AMD Ryzen 7 9800X3D, 32 GB DDR5.
+**Hardware Environment:**
+
+- GPU: NVIDIA RTX 4080 16 GB
+- CPU: AMD Ryzen 7 9800X3D
+- RAM: 32 GB DDR5
 
 ---
 
@@ -479,32 +549,49 @@ Practical experience configuring, diagnosing, and optimizing desktop computers, 
 - Driver and system configuration troubleshooting.
 - Workstation optimization for gaming, development, and AI inference.
 
+### Engineering Focus
+
+- System stability and reliability.
+- Hardware-aware performance optimization.
+- Resource utilization analysis.
+- Diagnosis of software, driver, and hardware-related issues.
+- Validation of configuration changes through controlled testing.
+
 ---
 
 # Technology Overview
 
+Technologies used across professional and independent engineering projects.
+
 | Category | Technologies |
 |---|---|
 | Programming | Python, TypeScript, JavaScript, Rust, C#, PHP, SQL, Bash, PowerShell |
-| Backend | FastAPI, Flask, Express, REST APIs, Webhooks |
-| Frontend | React, Next.js, Vite, HTML, CSS, Jinja2 |
-| Databases | PostgreSQL, SQLite, Redis, pgvector, Drizzle ORM, SQLAlchemy |
+| Backend | FastAPI, Flask, Express, Node.js, REST APIs, Webhooks |
+| Frontend | React, Next.js, Vite, TanStack Query, HTML, CSS, Jinja2 |
+| Databases & Storage | PostgreSQL, SQLite, Redis, pgvector, Drizzle ORM, SQLAlchemy, S3-compatible storage |
 | Artificial Intelligence | LLMs, RAG, AI Agents, vLLM, LangChain, TEI, ONNX, MCP |
+| Local AI | Qwen, GLM, Basalt, OpenCode, Hermes, ComfyUI, SwarmUI |
 | Infrastructure | Linux, Windows Server, Docker, Kubernetes, k3s, Nginx, systemd |
-| Networking | TCP/IP, DNS, SOCKS5, Reverse Proxies, Load Balancing |
-| Windows Engineering | Win32, ETW, CPU Sets, WASAPI, Media Foundation, WPF |
+| Networking | TCP/IP, DNS, SSL/TLS, SSH, SOCKS5, Reverse Proxies, Load Balancing, FreeRDP |
+| Windows Engineering | Win32, ETW, CPU Sets, WASAPI, Media Foundation, .NET, WPF |
 | Multimedia | FFmpeg, FFprobe, HLS, H.264, AAC |
+| Enterprise Integration | Nextcloud, 1C, Payment Gateways, Telephony, External APIs |
 | Development Operations | Git, GitHub Actions, CI/CD, Monitoring, Backup and Recovery |
+
+This technology overview reflects practical exposure and project experience rather than an assertion of equal proficiency across every technology.
 
 # Engineering Principles
 
 - Understand the problem before selecting technologies.
+- Take responsibility for architectural decisions and implementation.
 - Design systems around practical requirements and operational constraints.
 - Separate responsibilities across application and infrastructure layers.
-- Consider failure scenarios, recovery, and maintainability.
+- Consider failure scenarios, recovery, security, and maintainability.
 - Validate technical decisions through testing and observable behavior.
-- Use AI-assisted engineering tools while maintaining responsibility for architectural decisions, integration, and validation.
+- Use AI-assisted engineering tools while maintaining responsibility for architecture, integration, and validation.
 - Distinguish implemented functionality from experimental or planned capabilities.
+- Avoid unsupported performance claims and unverified technical assumptions.
+- Continuously improve engineering knowledge through practical development and experimentation.
 
 # Confidentiality & Source Availability
 
@@ -514,28 +601,38 @@ Independent projects may also remain closed-source for privacy, security, or per
 
 Technical descriptions focus on engineering responsibilities, architectural concepts, implemented functionality, and available verification evidence.
 
+Public software repositories contain independently developed applications, documentation, and available release artifacts.
+
+# Education
+
+**Vocational Diploma in Information Systems and Programming (2024)**
+
 # Professional Opportunities
 
 Open to international employment and relocation in the following areas:
 
-- Software Engineering
-- Applied AI Engineering
+- Software & Systems Engineering
+- Applied AI Engineering & Automation
 - AI Infrastructure & LLMOps
 - Backend & Full-Stack Development
-- Systems Engineering
-- DevOps & IT Operations
+- Data Engineering
+- DevOps & Infrastructure Engineering
+- IT Operations & System Administration
 - Systems Integration
 - Technical Automation
 
-**English:** B2 (Upper-Intermediate)
+**Professional experience:** 2+ years
+
+**Languages:** Russian (Native), English (B2 — Upper-Intermediate)
 
 **Mobility:** Open to international relocation and on-site employment.
 
-**Work Authorization:** Visa sponsorship required.
+**Work authorization:** Visa sponsorship required.
 
 # Contact
 
 **Timur Khayretdinov**
 
-- GitHub: [s777enx](https://github.com/s777enx)
+- GitHub: [vvhatvvhat](https://github.com/vvhatvvhat)
 - Email: [s777enx@gmail.com](mailto:s777enx@gmail.com)
+- Telegram: [@thaiops](https://t.me/thaiops)
