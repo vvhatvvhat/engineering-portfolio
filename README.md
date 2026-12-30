@@ -18,6 +18,28 @@ My experience includes over two years of professional engineering work, enterpri
 - Network engineering, diagnostics, and performance optimization.
 - AI-assisted software engineering with human oversight and technical validation.
 
+## Contents
+
+- [Commercial Engineering](#commercial-engineering-1)
+  - [Enterprise ERP Platform](#01-enterprise-erp-platform)
+  - [Enterprise RAG & AI Platform](#02-enterprise-rag--ai-platform)
+  - [Rating & Data Enrichment Platform](#03-rating--data-enrichment-platform)
+  - [Enterprise Learning Platform](#04-enterprise-learning-platform)
+  - [High-Availability Infrastructure](#05-high-availability-infrastructure)
+  - [Offline-First Android Application](#06-offline-first-android-application)
+  - [Enterprise Systems Integration](#07-enterprise-systems-integration)
+- [Independent Engineering](#independent-engineering-1)
+  - [WindowsThreadOrchestrator](#08-windowsthreadorchestrator)
+  - [SXRealms](#09-sxrealms)
+  - [VPN Cascade & Network Infrastructure](#10-vpn-cascade--network-infrastructure)
+  - [AI Code — Local AI Engineering Environment](#11-ai-code--local-ai-engineering-environment)
+  - [Clippy](#12-clippy)
+  - [YTMediaStudio](#13-ytmediastudio)
+  - [Local Generative AI Lab](#14-local-generative-ai-lab)
+  - [Hardware & Performance Engineering](#15-hardware--performance-engineering)
+- [Technology Overview](#technology-overview)
+- [Professional Opportunities](#professional-opportunities)
+
 ## Project Directory
 
 ### Commercial Engineering
@@ -40,9 +62,8 @@ My experience includes over two years of professional engineering work, enterpri
 | SXRealms | Full-Stack, Media Infrastructure |
 | VPN Cascade | Networking, Infrastructure |
 | AI Code | Local AI, Process Orchestration |
-| Clippy | Native Windows Multimedia |
-| YTMediaStudio | Desktop Software Engineering |
-| SILENXRoute | Windows Network Integration |
+| [Clippy](https://github.com/s777enx/Clippy) | Native Windows Multimedia |
+| [YTMediaStudio](https://github.com/s777enx/YTMediaStudio) | Desktop Software Engineering |
 | Local Generative AI Lab | AI Deployment, Inference |
 | Hardware & Performance Engineering | System Optimization, Diagnostics |
 
@@ -62,7 +83,7 @@ Designed and developed a comprehensive enterprise resource planning platform int
 
 - Multi-tenant application architecture.
 - Role-based access control and tenant-level data isolation.
-- Workforce scheduling and attendance management.
+- Workforce scheduling, photo-based shift confirmation, and timesheet approval and export.
 - Recruitment and personnel management workflows.
 - CRM, procurement, inventory, and document management.
 - Client-facing portals and reporting systems.
@@ -109,7 +130,7 @@ Developed an enterprise AI ecosystem for document processing, knowledge retrieva
 - Streaming responses through Server-Sent Events.
 - Containerized model-serving infrastructure.
 
-**Technologies:** Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, LangChain, BM25, vLLM, TEI, ONNX, Docker, Kubernetes, PHP, JavaScript, Nextcloud.
+**Technologies:** Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, LangChain, BM25, vLLM, Docker, PHP, JavaScript, Nextcloud.
 
 ---
 
@@ -227,6 +248,8 @@ Personal software projects and infrastructure experiments developed to solve pra
 
 ## 08. WindowsThreadOrchestrator
 
+**Status:** Private · Work in progress.
+
 **Domain:** Windows Internals / Systems Programming / Performance Engineering
 
 An experimental Windows application for observing thread scheduling behavior and managing thread placement through native operating system interfaces.
@@ -287,7 +310,7 @@ A privately maintained modular web platform combining user profiles, social func
 
 **Technologies:** Python, Flask, Jinja2, SQLite, FFmpeg, FFprobe, WebSockets, Gunicorn, Nginx, systemd.
 
-**Source Availability:** Private.
+**Status:** Private · Closed source.
 
 ---
 
@@ -355,6 +378,8 @@ Third-party inference engines, models, and AI clients are used as dependencies r
 
 ## 12. Clippy
 
+[Source and releases](https://github.com/s777enx/Clippy)
+
 **Domain:** Native Windows Development / Multimedia Engineering
 
 A lightweight Windows utility for recording a selected screen region with system audio.
@@ -385,6 +410,8 @@ A lightweight Windows utility for recording a selected screen region with system
 
 ## 13. YTMediaStudio
 
+[Source and releases](https://github.com/s777enx/YTMediaStudio)
+
 **Domain:** Desktop Software Engineering / Multimedia Integration
 
 A Windows desktop application for retrieving media metadata and downloading authorized media in selectable formats and quality levels.
@@ -410,26 +437,7 @@ A Windows desktop application for retrieving media metadata and downloading auth
 
 ---
 
-## 14. SILENXRoute
-
-**Domain:** Windows Networking / Desktop Integration
-
-A Windows networking utility designed to integrate SOCKS5 proxy functionality with an existing desktop application.
-
-### Engineering Scope
-
-- Native Windows application interface.
-- Proxy configuration management.
-- Installation and update components.
-- Configuration reapplication mechanisms.
-- Compatibility-oriented integration.
-- Configuration verification.
-
-**Technologies:** Rust, C#, .NET, PowerShell, SOCKS5.
-
----
-
-## 15. Local Generative AI Lab
+## 14. Local Generative AI Lab
 
 **Domain:** AI Infrastructure / Model Deployment / Inference Engineering
 
@@ -452,7 +460,7 @@ A personal GPU-based environment for experimenting with locally hosted language 
 
 ---
 
-## 16. Hardware & Performance Engineering
+## 15. Hardware & Performance Engineering
 
 **Domain:** Computer Systems / Hardware Diagnostics / Performance Optimization
 
